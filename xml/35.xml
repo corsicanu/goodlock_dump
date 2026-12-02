@@ -2,7 +2,7 @@
 	<resultCode>0</resultCode> 
 	<resultMsg>Success</resultMsg>
 	<startNum>1</startNum>
-	<endNum>29</endNum>
+	<endNum>30</endNum>
 	<isEndOfList>true</isEndOfList>
 	<appInfo>
 		<productID>000008663391</productID>
@@ -282,7 +282,7 @@ Floating notifications
 		<productID>000009132129</productID>
 		<productName><![CDATA[NotiStar]]></productName>
 		<appId>com.samsung.systemui.notilus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009132129/IconImage_20260730054103555_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009132129/IconImage_20261202033950098_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -329,7 +329,7 @@ Tip: Long-press the NotiStar menu in the Good Lock app to create a shortcut icon
 		<productID>000009018518</productID>
 		<productName><![CDATA[Edge lighting+]]></productName>
 		<appId>com.samsung.android.edgelightingplus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009018518/IconImage_20261115223241932_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009018518/IconImage_20261202034010455_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -904,10 +904,90 @@ Pre-preparation for OneUI 3]]></updateDescription>
 		<fromPrepost>Y</fromPrepost>
 	</appInfo>
 	<appInfo>
+		<productID>000009375609</productID>
+		<productName><![CDATA[Camera Assistant]]></productName>
+		<appId>com.samsung.android.app.cameraassistant</appId>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009375609/IconImage_20261202042514498_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<currencyUnit>€</currencyUnit>
+		<price>0.00</price>
+		<discountPrice>0.00</discountPrice>
+		<discountFlag>N</discountFlag>
+		<versionName><![CDATA[3.0.00.3]]></versionName>
+		<versionCode>300003000</versionCode> 
+		<realContentSize>10668305</realContentSize>
+		<restrictedAge>0</restrictedAge>
+		<permission></permission>
+			<updateDescription><![CDATA[Support model
+- One UI 7.0 or higher : S25/A56/M56/F56
+- One UI 6.1 or higher : S24FE/S21FE/A55/M53/Quantum5/Fold6/Flip6
+- One UI 6.0 or higher : S24/A73/A72/A54/A53/A52s/A52 5G/A52/M54/F54/Quantum 2
+- One UI 5.1 or higher : S23/S23FE/S22/S21/S20/Note20/Fold5/Flip5/Fold4/Flip4/Fold3/Flip3/Fold2/Flip
+
+<v3.0.00.3>
+Apply stabilization code
+
+<v3.0.00.2>
+- Added the "HDR10+"
+- Added the "Save videos to external storage"]]></updateDescription>
+		<sellerName><![CDATA[Samsung Electronics Co.,Ltd.]]></sellerName>
+		<categoryName><![CDATA[Content Gifts]]></categoryName>
+		<averageRating><![CDATA[0]]></averageRating><description><![CDATA[Customize your own camera settings to your preference
+
+[Description]
+It provides ON/OFF features for the following features:
+- Zoom shortcuts
+  Select the extra zoom shortcuts to show in Camera.
+- Auto HDR
+  Blend the best parts of multiple exposures into a single picture with improved colour and detail.
+- Picture softening
+  Smooth out sharp edges and textures in Photo mode pictures.
+- Auto lens switching
+  Let the camera pick the best lens based on the zoom, lighting, and distance to the subject.
+- Distortion correction
+  Automatically fix bowing or bending lines caused by lens and perspective distortion.
+- Adaptive pixel
+  Reduce noise in low light shots by combining multiple lower-resolution frames into the final high-resolution picture.
+- Upscale digital zoom
+  If the resolution decreases due to zoom, upscale pictures back to the resolution you selected.
+- Quick tap shutter
+  Take pictures as soon as your finger touches the Shutter button instead of when you lift it off. You can still swipe or press and hold the Shutter button to capture GIFs, burst shots, and videos, but a picture will be taken too.
+- Prioritize focus over speed
+  Wait for the camera to finish focusing before triggering the shutter. This may delay the shutter slightly.
+- Video recording in Photo mode
+  Touch and hold the Shutter button to record videos in Photo mode.
+- DOF adapter correction
+  Automatically correct images flipped by external depth-of-field adapters. This correction is only applied in Pro and Pro Video modes.
+- Anamorphic lens correction
+  Automatically de-squeeze previews and videos to correct distortion from external anamorphic lenses. This correction is only applied in Pro Video mode while using 16:9 ratio (8K and 120 fps excluded).
+- HDR10+
+  Optimize the color and contrast of videos recorded in Video and Pro video modes. When HDR of the camera setting is turned on, it can be used.
+- Audio monitoring
+  Monitor the sound to be recorded in video modes through external output devices such as BT, HDMI, and USB earphones.
+- Save videos to external storage
+  Automatically save videos to an external storage device connected to the USB-C port on your phone. Compatible with Video, Pro video, Portrait Video, Slow motion, and Hyperlapse modes.
+- Clean preview on HDMI displays
+  Show the camera preview without settings or buttons on HDMI-connected displays.
+
+The following features are also available.  
+- Timer multi-photo options
+- Camera timeout
+- Dim screen while recording
+
+[Language]
+- English
+- Korean
+- Chinese Simplified
+- French
+...
+
+#GoodLockFriends #10]]></description>
+		<fromPrepost>Y</fromPrepost>
+	</appInfo>
+	<appInfo>
 		<productID>000009364060</productID>
 		<productName><![CDATA[Nice Shot]]></productName>
 		<appId>com.samsung.android.app.captureplugin</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009364060/IconImage_20261029071605730_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009364060/IconImage_20261202034121936_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1029,7 +1109,7 @@ Provides a variety of screen shot options.(Some functions are available only on 
 		<productID>000009132152</productID>
 		<productName><![CDATA[Routines+]]></productName>
 		<appId>com.samsung.android.app.routineplus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009132152/IconImage_20260730062156022_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009132152/IconImage_20261202034045508_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1178,7 +1258,7 @@ English, Korean, Chinese Simplified, Japanese
 		<productID>000009390921</productID>
 		<productName><![CDATA[RegiStar]]></productName>
 		<appId>com.samsung.android.app.galaxyregistry</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009390921/IconImage_20261113034841318_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009390921/IconImage_20261202034146178_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1539,7 +1619,7 @@ Previously allowed permissions can be reset on Apps menu in device settings afte
 		<productID>000008414529</productID>
 		<productName><![CDATA[Gallery Assistant]]></productName>
 		<appId>com.samsung.android.gallery.assistant.app</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000008414529/IconImage_20260722013038667_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000008414529/IconImage_20261202103937205_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1591,7 +1671,7 @@ The following access permissions are required to provide you with this service. 
 		<productID>000008122674</productID>
 		<productName><![CDATA[Game Booster +]]></productName>
 		<appId>com.samsung.android.game.honeyplayplus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000008122674/IconImage_20261120104724672_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000008122674/IconImage_20261202070217623_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1658,7 +1738,7 @@ Speeds up the intro videos when launching a game.
 		<productID>000005293390</productID>
 		<productName><![CDATA[Keys Cafe]]></productName>
 		<appId>com.samsung.android.keyscafe</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000005293390/IconImage_20260914085751923_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000005293390/IconImage_20261202070230243_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1980,7 +2060,7 @@ Set double tap to shortcut by pressing S Pen
 		<productID>000003206291</productID>
 		<productName><![CDATA[Sound Assistant]]></productName>
 		<appId>com.samsung.android.soundassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261120083606477_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261202070314490_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -2162,7 +2242,7 @@ Provide custom effect creation option.
 		<productID>000004623161</productID>
 		<productName><![CDATA[Theme Park]]></productName>
 		<appId>com.samsung.android.themedesigner</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000004623161/IconImage_20261103125556524_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000004623161/IconImage_20261202070256240_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -2300,7 +2380,7 @@ Permissions (Required)
 		<productID>000005212031</productID>
 		<productName><![CDATA[Wonderland]]></productName>
 		<appId>com.samsung.android.wonderland.wallpaper</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000005212031/IconImage_20261109103531307_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000005212031/IconImage_20261202070242250_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
