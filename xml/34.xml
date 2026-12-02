@@ -2,7 +2,7 @@
 	<resultCode>0</resultCode> 
 	<resultMsg>Success</resultMsg>
 	<startNum>1</startNum>
-	<endNum>25</endNum>
+	<endNum>26</endNum>
 	<isEndOfList>true</isEndOfList>
 	<appInfo>
 		<productID>000008669143</productID>
@@ -138,7 +138,7 @@ v15.0.00.7
 		<productID>000009132129</productID>
 		<productName><![CDATA[NotiStar]]></productName>
 		<appId>com.samsung.systemui.notilus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009132129/IconImage_20260730054103555_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009132129/IconImage_20261202033950098_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1060,7 +1060,7 @@ Pre-preparation for OneUI 3]]></updateDescription>
 		<productID>000009364060</productID>
 		<productName><![CDATA[Nice Shot]]></productName>
 		<appId>com.samsung.android.app.captureplugin</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009364060/IconImage_20261029071605730_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009364060/IconImage_20261202034121936_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1179,10 +1179,144 @@ Provides a variety of screen shot options.(Some functions are available only on 
 		<fromPrepost>Y</fromPrepost>
 	</appInfo>
 	<appInfo>
+		<productID>000009371537</productID>
+		<productName><![CDATA[Camera Assistant]]></productName>
+		<appId>com.samsung.android.app.cameraassistant</appId>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009371537/IconImage_20261202042533113_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<currencyUnit>€</currencyUnit>
+		<price>0.00</price>
+		<discountPrice>0.00</discountPrice>
+		<discountFlag>N</discountFlag>
+		<versionName><![CDATA[2.1.00.2]]></versionName>
+		<versionCode>210002000</versionCode> 
+		<realContentSize>9498279</realContentSize>
+		<restrictedAge>0</restrictedAge>
+		<permission></permission>
+			<updateDescription><![CDATA[Support model
+- One UI 6.1 or higher : S24FE/S21FE/A55/M53/Quantum5/Fold6/Flip6
+- One UI 6.0 or higher : S24/A73/A72/A54/A53/A52s/A52 5G/A52/M54/F54/Quantum 2
+- One UI 5.1 or higher : S23/S23FE/S22/S21/S20/Note20/Fold5/Flip5/Fold4/Flip4/Fold3/Flip3/Fold2/Flip
+
+<v2.1.00.2>
+Apply stabilization code
+
+<v2.1.00.1>
+Support new features : S24 
+1. Added "Zoom shortcuts" → 10x, 100x
+2. Added the "DOF adapter correction"
+  - Automatically correct images flipped by external depth-of-field adapters. 
+  - This correction is only applied in Pro and Pro Video modes.
+3. Added the "Anamorphic lens correction"
+  - Automatically de-squeeze previews and videos to correct distortion from external anamorphic lenses. 
+  - This correction is only applied in Pro Video mode while using 16:9 ratio (8K and 120 fps excluded).
+4. Added the "Audio monitoring"
+  - Monitor the sound to be recorded in video modes through external output devices such as BT, HDMI, and USB earphones.
+
+<v2.0.01.0>
+Apply stabilization code
+
+<v2.0.00.0>
+1. "Optical quality crop zoom" → "2x crop zoom shortcut"
+ ※ Only the name/description phrase has been changed.
+2. Added the "High resolution settings" 
+ - "Adaptive pixel" option is moved to "High resolution settings" .
+ - Added the "Upscale digital zoom" option (under "High resolution settings")
+3. Added the "Distortion correction" option
+4. Deleted "Capture speed" option
+ ※ It moved to "Camera settings > Advanced intelligence options". 
+5. If you do not use the camera app for a long time, add a guide to the problem of not being able to enter Camera Assistant
+ "The Camera app was put in deep sleep to save battery. Remove it from your deep sleeping apps in Settings to use Camera Assistant."
+(Need software update of One UI 6.0) 
+
+<v1.1.03.1>
+ - Add the optical quality crop zoom [S23]
+  (Need software update after August)
+
+<v1.1.02.2>
+ - Add the adaptive pixel [S23]
+ - Delete the fast capture of high resolution [S23]
+  (Need software update after June) 
+
+<v1.1.01.0>
+ - Add Prioritize focus over speed [S23]
+ - Support Auto lens switching [S21/S20/Note20/Fold4/Fold3]
+  (Need software update after April) 
+
+<v1.1.00.4>
+Support new features :
+ - Support version : One UI 5.1 or higher
+ - Support model : S23/S22/S21/S20/Note20/Fold4/Flip4/Fold3/Flip3/Fold2/Flip
+
+<v1.1.00.3>
+Support new features :  S23, S22 ONEUI5.1
+1. Add Picture softening step
+ - OFF / 50 (addition) / 100
+2. Add Capture Speed Step
+ - Speed priority, picture quality precondition
+3. Timer multi-photo options
+ - In addition of shooting intervals (currently 1.5 seconds fixed) settings
+4. Dim screen while recording
+ - The function to set the screen dark when shooting video
+5. Quick tap shutter
+ -  Take pictures as soon as your finger touches the Shutter button instead of when you lift it off. You can still swipe or press and hold the Shutter button to capture GIFs, burst shots, and videos, but a picture will be taken too.
+
+<v1.0.00.5>
+- The description text has been modified.
+- A color palette icon has been applied.]]></updateDescription>
+		<sellerName><![CDATA[Samsung Electronics Co.,Ltd.]]></sellerName>
+		<categoryName><![CDATA[Content Gifts]]></categoryName>
+		<averageRating><![CDATA[0]]></averageRating><description><![CDATA[Customize your own camera settings to your preference
+[Description]
+It provides ON/OFF features for the following features:
+- Zoom shortcuts
+  Select the extra zoom shortcuts to show in Camera.
+- Auto HDR
+  Capture more details in the bright and dark areas of your pictures and videos.
+- Picture softening
+  Smooth out sharp edges and textures in Photo mode pictures.
+- Auto lens switching
+  Let the camera pick the best lens based on the zoom, lighting, and distance to the subject.
+- Distortion correction
+  Automatically fix bowing or bending lines caused by lens and perspective distortion.
+- Adaptive pixel
+  Reduce noise in low light shots by combining multiple lower-resolution frames into the final high-resolution picture.
+- Upscale digital zoom
+  If the resolution decreases due to zoom, upscale pictures back to the resolution you selected.
+- Quick tap shutter
+  Take pictures as soon as your finger touches the Shutter button instead of when you lift it off. You can still swipe or press and hold the Shutter button to capture GIFs, burst shots, and videos, but a picture will be taken too.
+- Prioritize focus over speed
+  Wait for the camera to finish focusing before triggering the shutter. This may delay the shutter slightly.
+- Video recording in Photo mode
+  Touch and hold the Shutter button to record videos in Photo mode.
+- DOF adapter correction
+  Automatically correct images flipped by external depth-of-field adapters. This correction is only applied in Pro and Pro Video modes.
+- Anamorphic lens correction
+  Automatically de-squeeze previews and videos to correct distortion from external anamorphic lenses. This correction is only applied in Pro Video mode while using 16:9 ratio (8K and 120 fps excluded).
+- Audio monitoring
+  Monitor the sound to be recorded in video modes through external output devices such as BT, HDMI, and USB earphones.
+- Clean preview on HDMI displays
+  Show the camera preview without settings or buttons on HDMI-connected displays.
+
+The following features are also available.  
+- Timer multi-photo options
+- Camera timeout
+- Dim screen while recording
+
+[Language]
+- English
+- Korean
+- Chinese Simplified
+- French
+...
+
+#GoodLockFriends #10 "]]></description>
+		<fromPrepost>Y</fromPrepost>
+	</appInfo>
+	<appInfo>
 		<productID>000009132152</productID>
 		<productName><![CDATA[Routines+]]></productName>
 		<appId>com.samsung.android.app.routineplus</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009132152/IconImage_20260730062156022_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009132152/IconImage_20261202034045508_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1331,7 +1465,7 @@ English, Korean, Chinese Simplified, Japanese
 		<productID>000009390921</productID>
 		<productName><![CDATA[RegiStar]]></productName>
 		<appId>com.samsung.android.app.galaxyregistry</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000009390921/IconImage_20261113034841318_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009390921/IconImage_20261202034146178_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1644,7 +1778,7 @@ Previously allowed permissions can be reset on Apps menu in device settings afte
 		<productID>000005293390</productID>
 		<productName><![CDATA[Keys Cafe]]></productName>
 		<appId>com.samsung.android.keyscafe</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000005293390/IconImage_20260914085751923_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000005293390/IconImage_20261202070230243_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -1966,7 +2100,7 @@ Set double tap to shortcut by pressing S Pen
 		<productID>000003206291</productID>
 		<productName><![CDATA[Sound Assistant]]></productName>
 		<appId>com.samsung.android.soundassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261120083606477_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261202070314490_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -2148,7 +2282,7 @@ Provide custom effect creation option.
 		<productID>000004623161</productID>
 		<productName><![CDATA[Theme Park]]></productName>
 		<appId>com.samsung.android.themedesigner</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000004623161/IconImage_20261103125556524_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000004623161/IconImage_20261202070256240_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
@@ -2286,7 +2420,7 @@ Permissions (Required)
 		<productID>000005212031</productID>
 		<productName><![CDATA[Wonderland]]></productName>
 		<appId>com.samsung.android.wonderland.wallpaper</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000005212031/IconImage_20261109103531307_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000005212031/IconImage_20261202070242250_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
