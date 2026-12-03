@@ -2,7 +2,7 @@
 	<resultCode>0</resultCode> 
 	<resultMsg>Success</resultMsg>
 	<startNum>1</startNum>
-	<endNum>24</endNum>
+	<endNum>23</endNum>
 	<isEndOfList>true</isEndOfList>
 	<appInfo>
 		<productID>000008662771</productID>
@@ -861,146 +861,6 @@ English, Korean, Chinese Simplified, Japanese
 		<fromPrepost>Y</fromPrepost>
 	</appInfo>
 	<appInfo>
-		<productID>000006540978</productID>
-		<productName><![CDATA[Camera Assistant]]></productName>
-		<appId>com.samsung.android.app.cameraassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000006540978/IconImage_20261008083354784_NEW_WAP_ICON_512_512.png</iconImgURL>
-		<currencyUnit>€</currencyUnit>
-		<price>0.00</price>
-		<discountPrice>0.00</discountPrice>
-		<discountFlag>N</discountFlag>
-		<versionName><![CDATA[4.5.00.20]]></versionName>
-		<versionCode>450020000</versionCode> 
-		<realContentSize>12270099</realContentSize>
-		<restrictedAge>0</restrictedAge>
-		<permission>STATUS_BAR||EXPAND_STATUS_BAR||MANAGE_EXTERNAL_STORAGE||ACCESS_NETWORK_STATE</permission>
-			<updateDescription><![CDATA[Support model
-- One UI 9.0 or higher : S26FE/Flip8/Fold8/TabS12
-- One UI 8.5 or higher : A57/A37/A36/M36/A35/M35/A34/M34/TabS11/TabS10/TabS10FE/TabS9/TabS9FE
-- One UI 8.0 or higher : S26/Flip7/Fold7/S25FE
-- One UI 7.0 or higher : S25/A56/M56/F56
-- One UI 6.1 or higher : S24FE/S21FE/A55/M53/Quantum5/Fold6/Flip6
-- One UI 6.0 or higher : S24/A73/A72/A54/A53/A52s/A52 5G/A52/M54/F54/Quantum 2
-- One UI 5.1 or higher : S23/S23FE/S22/S21/S20/Note20/Fold5/Flip5/Fold4/Flip4/Fold3/Flip3/Fold2/Flip
-
-<v5.0.00.7>
-Apply stabilization code
-
-<v5.0.00.6>
-- Mirror View Feature Added (Z Flip8 Exclusive)
-- Camera Auto-Off – On/Off Control Now Available
-- Photo Mode – Minimum Shutter Speed 1/60 Added
-- Camera Assistant – Multi-Language Support
-- TILTA – Usability Improvements
-
-<v4.5.00.20>
-- Update UX for 24 MP resolution
-- Applied stabilization code
-
-<v4.5.00.19>
-- Touch AF/AE in Pro video mode
-- Focus peaking in pro modes
-- Auto focus speed and sensitivity 
-- Swipe Shutter button to
-- 24 MP resolution
-- Advanced Photo mode controls
-- Optical image stabilization (OIS)
-- Video softening
-- 8K recording when mirroring 
-- Presets in Pro mode
-- Customize indicators
-- TILTA wireless lens controller
-- Additional modes
-
-<v4.0.00.6>
-- 3D capture [Flip7/Fold7/S25]
-
-<v4.0.00.4>
- - Auto zoom in Flex mode [Flip7]
-
-<v4.0.00.1>
-Motion photo shutter sound (Flip7/Fold7)
-  - Sound / Timing
-
-<v3.0.00.3>
-Apply stabilization code
-
-<v3.0.00.2>
-- Added the "HDR10+"
-- Added the "Save videos to external storage"]]></updateDescription>
-		<sellerName><![CDATA[Good Lock Labs]]></sellerName>
-		<categoryName><![CDATA[Good Lock]]></categoryName>
-		<averageRating><![CDATA[8]]></averageRating><description><![CDATA[Customize your camera settings to suit your preferences.
-
-The following features are available:
-(Some features may not be available on all models.)
-
-Lens and zoom
-- Zoom shortcuts
-- Auto lens switching
-Focus
-- Touch AF/AE in Pro video mode
-- Focus peaking in pro modes
-- Auto focus speed and sensitivity
-- Prioritize focus over speed
-
-Shutter
-- Swipe Shutter button to edge to
-- Timer multi-photo options
-- Quick tap shutter
-- Video recording in Photo mode
-
-Photos
-- 24 MP resolution
-- Auto HDR
-- Photo softening
-- Distortion correction
-- Advanced Photo mode controls
-- Advanced resolution options
-  · Adaptive pixel
-  · Upscale digital zoom
-- Mirror view
-
-Video
-- HDR10+
-- Video softening
-- Dim screen while recording
-- 8K recording when mirroring
-- Optical image stabilization (OIS)
-
-Presets
-- Presets in Pro mode
-
-Capture for Galaxy XR
-- 3D capture
-
-Additional modes
-- Night
-- Single take
-- Dual rec
-
-Camera preview
-- Camera timeout
-- Clean preview on HDMI displays
-- Customize indicators
-
-External accessories
-- DOF adapter correction
-- Anamorphic lens correction
-- TILTA wireless lens controller
-- Audio monitoring
-
-[Language]
-- English
-- Korean
-- Chinese Simplified
-- French
-...
-
-#GoodLockFriends #10]]></description>
-		<fromPrepost></fromPrepost>
-	</appInfo>
-	<appInfo>
 		<productID>000007812075</productID>
 		<productName><![CDATA[Display Assistant]]></productName>
 		<appId>com.samsung.android.displayassistant</appId>
@@ -1527,7 +1387,7 @@ Set double tap to shortcut by pressing S Pen
 		<productID>000003206291</productID>
 		<productName><![CDATA[Sound Assistant]]></productName>
 		<appId>com.samsung.android.soundassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261202070314490_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261203113409439_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
