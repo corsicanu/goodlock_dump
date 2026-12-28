@@ -1,0 +1,12 @@
+[
+  {"sdk": "37", "os": "17", "device": "SM-S948B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "36", "os": "16", "device": "SM-S948B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "35", "os": "15", "device": "SM-S928B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "34", "os": "14", "device": "SM-S928B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "33", "os": "13", "device": "SM-F946B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "32", "os": "12L", "device": "SM-F936B", "csc": "EUX", "mcc": "262", "mnc": "01"},
+  {"sdk": "31", "os": "12", "device": "SM-G998B", "csc": "DBT", "mcc": "262", "mnc": "01"},
+  {"sdk": "30", "os": "11", "device": "SM-N985F", "csc": "DBT", "mcc": "262", "mnc": "01"},
+  {"sdk": "29", "os": "10", "device": "SM-N985F", "csc": "DBT", "mcc": "262", "mnc": "01"},
+  {"sdk": "28", "os": "9", "device": "SM-G965F", "csc": "DBT", "mcc": "262", "mnc": "01"}
+]
