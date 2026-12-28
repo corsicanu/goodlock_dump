@@ -64,27 +64,32 @@ jobs:
 
     steps:
 
+      - name: Checkout repo
+        uses: actions/checkout@master
+        with:
+          ref: 'main'
+
       - name: Check for update
         id: check
         run: |
+          live="$RUNNER_TEMP/live-${{ matrix.sdk }}.xml"
+          current="xml/${{ matrix.sdk }}.xml"
+          # List "appId versionCode" pairs, so icon/description/rating changes are ignored
+          versions() { grep -oE '<(appId|versionCode)>[^<]*' "$1" | sed 's/.*>//' | paste - - | sort; }
           need_update=0
-          curl --retry 5 --retry-delay 5 "http://vas.samsungapps.com/product/getContentCategoryProductList.as?contentCategoryID=0000005309&versionCode=301001000&mcc=262&mnc=01&csc=${{ matrix.csc }}&deviceId=${{ matrix.device }}&sdkVer=${{ matrix.sdk }}&callerId=com.samsung.android.goodlock&extuk=0191d6627f38685f&abiType=64&oneUiVersion=${{ matrix.oneui }}&cc=NONE&imgWidth=512&imgHeight=512&startNum=1&endNum=100&alignOrder=alphabetical&installInfo=Y&pd=0" > tmp-${{ matrix.sdk }}.xml
-          curl --retry 5 --retry-delay 5 "https://raw.githubusercontent.com/corsicanu/goodlock_dump/main/xml/${{ matrix.sdk }}.xml" > current-${{ matrix.sdk }}.xml
-          if [ ! -f current-${{ matrix.sdk }}.xml ]; then echo "" > current-${{ matrix.sdk }}.xml; fi
-          if [ "$(diff tmp-${{ matrix.sdk }}.xml current-${{ matrix.sdk }}.xml)" != "" ]; then need_update=1; fi
+          if ! curl --fail --retry 5 --retry-delay 5 -o "$live" "http://vas.samsungapps.com/product/getContentCategoryProductList.as?contentCategoryID=0000005309&versionCode=301001000&mcc=262&mnc=01&csc=${{ matrix.csc }}&deviceId=${{ matrix.device }}&sdkVer=${{ matrix.sdk }}&callerId=com.samsung.android.goodlock&extuk=0191d6627f38685f&abiType=64&oneUiVersion=${{ matrix.oneui }}&cc=NONE&imgWidth=512&imgHeight=512&startNum=1&endNum=100&alignOrder=alphabetical&installInfo=Y&pd=0"; then
+            echo "::warning::Could not fetch the app list for SDK ${{ matrix.sdk }}, skipping this run"
+          elif ! grep -q '<resultCode>0</resultCode>' "$live" || ! grep -q '<appId>' "$live"; then
+            echo "::warning::Invalid app list received for SDK ${{ matrix.sdk }}, skipping this run"
+          elif [ ! -f "$current" ] || [ "$(versions "$live")" != "$(versions "$current")" ]; then
+            need_update=1
+          fi
           echo "need_update=$need_update" >> $GITHUB_ENV
-
-      - name: Checkout repo
-        uses: actions/checkout@master
-        if: env.need_update == 1
-        with:
-          ref: 'main'
 
       - name: Update current version
         if: env.need_update == 1
         id: stuff
         run: |
-          rm -rf tmp* current*
           date=$(date +'%d-%m-%Y %H:%M:%S')
           echo "date=$date" >> $GITHUB_ENV
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -94,8 +99,8 @@ jobs:
           python3 -m pip install -r requirements.txt --upgrade
           python3 dumper.py -d ${{ matrix.device }} -s ${{ matrix.sdk }} -o ${{ matrix.os }} -c ${{ matrix.csc }} -v ${{ matrix.oneui }}
           echo "files=`echo -n $(find releases/${{ matrix.sdk }} -name '*.apk') | sed 's/\n/ /g'`" >> $GITHUB_ENV
-          git add *.xml
-          git commit -m "${{ matrix.os }}: update of $date [ci skip]"
+          git add xml/
+          git diff --cached --quiet || git commit -m "${{ matrix.os }}: update of $date [ci skip]"
           value=$(cat versions.txt)
           value="${value//'%'/'%25'}"
           value="${value//$'\n'/'%0A'}"
