@@ -101,11 +101,11 @@ jobs:
           echo "files=`echo -n $(find releases/${{ matrix.sdk }} -name '*.apk') | sed 's/\n/ /g'`" >> $GITHUB_ENV
           git add xml/
           git diff --cached --quiet || git commit -m "${{ matrix.os }}: update of $date [ci skip]"
-          value=$(cat versions.txt)
-          value="${value//'%'/'%25'}"
-          value="${value//$'\n'/'%0A'}"
-          value="${value//$'\r'/'%0D'}"
-          echo "::set-output name=release_body::$value"
+          {
+            echo "release_body<<EOF_BODY"
+            cat versions.txt
+            echo "EOF_BODY"
+          } >> "$GITHUB_OUTPUT"
             
       - name: Edit release assets
         if: env.need_update == 1
