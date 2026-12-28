@@ -16,11 +16,16 @@ jobs:
       max-parallel: 1
       matrix:
         include:
-          - device: "SM-S938B"
+          - device: "SM-S948B"
+            sdk: "37"
+            os: "17"
+            csc: "EUX"
+            oneui: "90500"
+          - device: "SM-S948B"
             sdk: "36"
             os: "16"
             csc: "EUX"
-            oneui: "80000"
+            oneui: "80500"
           - device: "SM-S928B"
             sdk: "35"
             os: "15"
