@@ -101,25 +101,27 @@ jobs:
           echo "files=`echo -n $(find releases/${{ matrix.sdk }} -name '*.apk') | sed 's/\n/ /g'`" >> $GITHUB_ENV
           git add xml/
           git diff --cached --quiet || git commit -m "${{ matrix.os }}: update of $date [ci skip]"
-          {
-            echo "release_body<<EOF_BODY"
-            cat versions.txt
-            echo "EOF_BODY"
-          } >> "$GITHUB_OUTPUT"
             
       - name: Edit release assets
         if: env.need_update == 1
-        uses: meeDamian/github-release@master
-        with:
-          token: ${{ secrets.TOKEN }}
+        env:
+          GH_TOKEN: ${{ secrets.TOKEN }}
           tag: ${{ matrix.sdk }}
-          name: ${{ matrix.os }} - Update of ${{ env.date }}
-          body: "${{ steps.stuff.outputs.release_body }}"
-          prerelease: true
-          files: |
-            ${{ env.files }}
-          allow_override: true
-          gzip: false
+          title: ${{ matrix.os }} - Update of ${{ env.date }}
+        run: |
+          if gh release view "$tag" > /dev/null; then
+            gh release upload "$tag" $files --clobber
+            # Remove apks that are no longer in Samsung's list. Based on the xml, not on the
+            # downloaded files, so a failed download doesn't remove the existing apk
+            for asset in $(gh release view "$tag" --json assets --jq '.assets[].name'); do
+              if ! grep -qF "<appId>${asset%.apk}</appId>" "xml/$tag.xml"; then
+                gh release delete-asset "$tag" "$asset" --yes
+              fi
+            done
+            gh release edit "$tag" --title "$title" --notes-file versions.txt --prerelease --draft=false
+          else
+            gh release create "$tag" $files --title "$title" --notes-file versions.txt --prerelease
+          fi
 
       - name: Push changes to repo
         if: env.need_update == 1
